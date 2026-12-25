@@ -1,5 +1,63 @@
 [
  {
+  "id": "2026-12-21_073811_ALIENWARE-M16-R2",
+  "title": "ALIENWARE m16 R2",
+  "cat": "C",
+  "catLabel": "Extreme Performance",
+  "cond": "FOREIGN USED",
+  "price": 2370000,
+  "priceText": "₦2.37M",
+  "tagline": "Extreme performance gaming laptop built for elite gaming, content creation, and heavy multitasking!",
+  "specs": [
+   "16\" 240Hz QHD Display ⚡",
+   "Intel Core Ultra 9 185H 2.30GHz",
+   "32GB RAM | 2TB SSD",
+   "NVIDIA RTX 4070, 8GB Dedicated Graphics 🔥",
+   "AlienFX RGB Backlit Keyboard 💡",
+   "Webcam | USB Ports | HDMI | Bluetooth",
+   "Laptop + Original Charger"
+  ],
+  "images": [
+   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838395/eet/2026-12-21_073811_ALIENWARE-M16-R2/01.jpg",
+   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838396/eet/2026-12-21_073811_ALIENWARE-M16-R2/02.jpg",
+   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838397/eet/2026-12-21_073811_ALIENWARE-M16-R2/03.jpg",
+   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838397/eet/2026-12-21_073811_ALIENWARE-M16-R2/04.jpg",
+   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838398/eet/2026-12-21_073811_ALIENWARE-M16-R2/05.jpg"
+  ],
+  "new": true,
+  "added": "2027-02-22T13:30:00+00:00",
+  "wa": "https://wa.me/2347039767265?text=Hi%20Ender%20Erdem%20Tech%20%F0%9F%91%8B%20Is%20the%20ALIENWARE%20m16%20R2%20%28%E2%82%A62.37M%29%20still%20available%3F%20Ref%3A%202026-12-21_073811_ALIENWARE-M16-R2"
+ },
+ {
+  "id": "2026-12-21_073709_ALIENWARE-X15-R2",
+  "title": "DELL Alienware x15 R2",
+  "cat": "C",
+  "catLabel": "Extreme Performance",
+  "cond": "FOREIGN USED",
+  "price": 1920000,
+  "priceText": "₦1.92M",
+  "tagline": "Ultra-powerful gaming laptop engineered for supreme performance, ultra-smooth visuals, and heavy graphics work!",
+  "specs": [
+   "15.6\" FHD Display (360Hz Ultra-Fast Refresh Rate)",
+   "Intel Core i9-12900H ⚡",
+   "32GB RAM | 1TB SSD",
+   "NVIDIA RTX 3070 Ti 8GB Dedicated Graphics 🔥",
+   "AlienFX RGB Backlit Keyboard 💡",
+   "Webcam | USB Ports | HDMI | Bluetooth",
+   "Laptop + Original Charger"
+  ],
+  "images": [
+   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838322/eet/2026-12-21_073709_ALIENWARE-X15-R2/01.jpg",
+   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838323/eet/2026-12-21_073709_ALIENWARE-X15-R2/02.jpg",
+   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838324/eet/2026-12-21_073709_ALIENWARE-X15-R2/03.jpg",
+   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838325/eet/2026-12-21_073709_ALIENWARE-X15-R2/04.jpg",
+   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838326/eet/2026-12-21_073709_ALIENWARE-X15-R2/05.jpg"
+  ],
+  "new": true,
+  "added": "2027-02-22T06:30:00+00:00",
+  "wa": "https://wa.me/2347039767265?text=Hi%20Ender%20Erdem%20Tech%20%F0%9F%91%8B%20Is%20the%20DELL%20Alienware%20x15%20R2%20%28%E2%82%A61.92M%29%20still%20available%3F%20Ref%3A%202026-12-21_073709_ALIENWARE-X15-R2"
+ },
+ {
   "id": "2026-12-16_115717_DELL-Precision-5550",
   "title": "DELL Precision 5550",
   "cat": "B",
@@ -142,35 +200,6 @@
   "new": true,
   "added": "2027-02-18T13:30:00+00:00",
   "wa": "https://wa.me/2347039767265?text=Hi%20Ender%20Erdem%20Tech%20%F0%9F%91%8B%20Is%20the%20DELL%20G15%205511%20%28%E2%82%A61.4M%29%20still%20available%3F%20Ref%3A%202026-12-16_105620_Dell-G15-5511"
- },
- {
-  "id": "2026-12-21_073709_ALIENWARE-X15-R2",
-  "title": "DELL Alienware x15 R2",
-  "cat": "C",
-  "catLabel": "Extreme Performance",
-  "cond": "FOREIGN USED",
-  "price": 1920000,
-  "priceText": "₦1.92M",
-  "tagline": "Ultra-powerful gaming laptop engineered for supreme performance, ultra-smooth visuals, and heavy graphics work!",
-  "specs": [
-   "15.6\" FHD Display (360Hz Ultra-Fast Refresh Rate)",
-   "Intel Core i9-12900H ⚡",
-   "32GB RAM | 1TB SSD",
-   "NVIDIA RTX 3070 Ti 8GB Dedicated Graphics 🔥",
-   "AlienFX RGB Backlit Keyboard 💡",
-   "Webcam | USB Ports | HDMI | Bluetooth",
-   "Laptop + Original Charger"
-  ],
-  "images": [
-   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838322/eet/2026-12-21_073709_ALIENWARE-X15-R2/01.jpg",
-   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838323/eet/2026-12-21_073709_ALIENWARE-X15-R2/02.jpg",
-   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838324/eet/2026-12-21_073709_ALIENWARE-X15-R2/03.jpg",
-   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838325/eet/2026-12-21_073709_ALIENWARE-X15-R2/04.jpg",
-   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838326/eet/2026-12-21_073709_ALIENWARE-X15-R2/05.jpg"
-  ],
-  "new": true,
-  "added": "2027-02-18T13:30:00+00:00",
-  "wa": "https://wa.me/2347039767265?text=Hi%20Ender%20Erdem%20Tech%20%F0%9F%91%8B%20Is%20the%20DELL%20Alienware%20x15%20R2%20%28%E2%82%A61.92M%29%20still%20available%3F%20Ref%3A%202026-12-21_073709_ALIENWARE-X15-R2"
  },
  {
   "id": "2026-12-16_115622_ALIENWARE-M16-R2",
@@ -2551,35 +2580,6 @@
   "new": true,
   "added": "2026-12-21T09:00:00+00:00",
   "wa": "https://wa.me/2347039767265?text=Hi%20Ender%20Erdem%20Tech%20%F0%9F%91%8B%20Is%20the%20DELL%20Latitude%205420%20%28%E2%82%A6540K%29%20still%20available%3F%20Ref%3A%202026-12-09_123335_Dell-Latitude-5420"
- },
- {
-  "id": "2026-12-21_073811_ALIENWARE-M16-R2",
-  "title": "ALIENWARE m16 R2",
-  "cat": "C",
-  "catLabel": "Extreme Performance",
-  "cond": "FOREIGN USED",
-  "price": 2370000,
-  "priceText": "₦2.37M",
-  "tagline": "Extreme performance gaming laptop built for elite gaming, content creation, and heavy multitasking!",
-  "specs": [
-   "16\" 240Hz QHD Display ⚡",
-   "Intel Core Ultra 9 185H 2.30GHz",
-   "32GB RAM | 2TB SSD",
-   "NVIDIA RTX 4070, 8GB Dedicated Graphics 🔥",
-   "AlienFX RGB Backlit Keyboard 💡",
-   "Webcam | USB Ports | HDMI | Bluetooth",
-   "Laptop + Original Charger"
-  ],
-  "images": [
-   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838395/eet/2026-12-21_073811_ALIENWARE-M16-R2/01.jpg",
-   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838396/eet/2026-12-21_073811_ALIENWARE-M16-R2/02.jpg",
-   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838397/eet/2026-12-21_073811_ALIENWARE-M16-R2/03.jpg",
-   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838397/eet/2026-12-21_073811_ALIENWARE-M16-R2/04.jpg",
-   "https://res.cloudinary.com/dhrpzlnpp/image/upload/c_limit,w_800,f_auto,q_auto/v1797838398/eet/2026-12-21_073811_ALIENWARE-M16-R2/05.jpg"
-  ],
-  "new": true,
-  "added": "2026-12-21T07:33:42+00:00",
-  "wa": "https://wa.me/2347039767265?text=Hi%20Ender%20Erdem%20Tech%20%F0%9F%91%8B%20Is%20the%20ALIENWARE%20m16%20R2%20%28%E2%82%A62.37M%29%20still%20available%3F%20Ref%3A%202026-12-21_073811_ALIENWARE-M16-R2"
  },
  {
   "id": "2026-12-09_114945_Dell-Precision-5530",
